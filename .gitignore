@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.cache/
+*.pyd
+*.o
+*.lib
+*.exp
+.ninja_deps
+.ninja_log
+build.ninja
+torchinductor_*/
